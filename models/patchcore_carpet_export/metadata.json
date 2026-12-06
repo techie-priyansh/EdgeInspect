@@ -1,0 +1,18 @@
+{
+    "framework": "Anomalib",
+    "framework_version": "2.3.3",
+    "dataset": "MVTec AD",
+    "category": "carpet",
+    "image_size": [
+        1024,
+        1024
+    ],
+    "memory_bank_shape": [
+        22937,
+        1536
+    ],
+    "memory_bank_dtype": "torch.float32",
+    "is_fitted": true,
+    "model_file": "patchcore_carpet.pth",
+    "config_file": "config.json"
+}

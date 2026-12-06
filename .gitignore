@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+.EdgeInspect/
+venv/
+env/
+
+# Dataset
+data/
+
+# Generated outputs
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Storenotebooks/*.ipynb
+notebooks/
+models/best.pt
